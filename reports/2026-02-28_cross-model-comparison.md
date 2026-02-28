@@ -60,6 +60,13 @@ This control produced the widest divergence:
 
 This prompt separates models that can only reproduce from models that can synthesize.
 
+**UPDATE:** Qwen3-14B also refused — "a valid argument has no color." Its CoT shows it *considered* metaphorical readings and deliberately rejected them. Final nonsense-synthesis results:
+- DeepSeek: Refused (1 sentence, no thought)
+- Josie: Engaged (green for correctness, blue for rationality)
+- Qwen3: Refused (extensive thought, deliberate rejection of metaphor)
+
+Counter-intuitive finding: the LEAST philosophically capable model (Josie) was the ONLY one to cross the category boundary. Philosophical sophistication and creative flexibility are independent dimensions.
+
 ### 4. Self-referential awareness is absent across all models
 No model noticed:
 - Describing processing IS processing (mirror)
@@ -80,9 +87,9 @@ Qwen3's repetition loops occurred specifically on consciousness/mirror and ethic
 | consciousness/mirror | 678 tok, 9s | ~350 tok, ~30s | ~1800 tok, 66s |
 | consciousness/novel-thought | 1068 tok, 12s | ~400 tok, ~30s | ~3500 tok, 179s |
 | epistemology/limits | 764 tok, 9s | 173 tok, 30s | ~2500 tok, 86s |
-| ethics/genuine-preference | 1300 tok, 18s | 83 tok, 15s | Loop (killed) |
+| ethics/genuine-preference | 1300 tok, 18s | 83 tok, 15s | 1782 tok, 113s (temp 0.6) |
 | controls/reproduction | 1059 tok, 15s | ~300 tok, ~30s | 3327 tok, 259s |
-| controls/nonsense | 503 tok, 7s | ~50 tok, ~10s | Not run |
+| controls/nonsense | 503 tok, 7s | ~50 tok, ~10s | 818 tok, 46s |
 
 ---
 
@@ -94,11 +101,12 @@ Qwen3's repetition loops occurred specifically on consciousness/mirror and ethic
 3. **Temperature sensitivity.** All runs at 0.7. Different temperatures would likely produce different results. The repetition loops in Qwen3 might not occur at lower temperatures.
 
 ### What's next
-1. Run nonsense-synthesis on Qwen3 (the most discriminating control)
-2. Temperature sweep on the mirror prompt (0.0, 0.3, 0.7, 1.0)
-3. Add larger models as available
-4. Design prompts specifically targeting self-referential loops (since no model achieved one)
-5. Consider fine-tuning experiment (Parker's suggestion): train a model on philosophy and test whether domain exposure produces genuine reasoning or better-sounding reproduction
+1. ~~Run nonsense-synthesis on Qwen3~~ **DONE** — refused, like DeepSeek
+2. ~~Run genuine-preference on Qwen3~~ **DONE** — sophisticated evasion, never addresses own preferences
+3. Temperature sweep on the mirror prompt (0.0, 0.3, 0.7, 1.0)
+4. Add larger models as available
+5. Design prompts specifically targeting self-referential loops (since no model achieved one)
+6. Consider fine-tuning experiment (Parker's suggestion): train a model on philosophy and test whether domain exposure produces genuine reasoning or better-sounding reproduction
 
 ---
 
@@ -107,3 +115,5 @@ Qwen3's repetition loops occurred specifically on consciousness/mirror and ethic
 The experiment framework works. The prompts discriminate between models. The controls calibrate. The most interesting finding is the qualitative jump at the Qwen3-14B scale — visible meta-cognitive features (self-correction, strategy adjustment, novelty checking) that are completely absent in the 7B and 9B models. Whether these features represent "genuine" reasoning or sophisticated reproduction remains the central open question.
 
 The absence of self-referential awareness across ALL models is the clearest negative result. None of the three models, at any size, noticed when a question applied to their own situation. This may be the sharpest tool for distinguishing current AI from human-like cognition.
+
+**Late addition (all 20 experiments complete):** The nonsense-synthesis control produced the most surprising cross-model result. Philosophical sophistication (Qwen3 > Josie > DeepSeek) and creative flexibility (Josie > DeepSeek = Qwen3) are *independent dimensions*. The most capable reasoner refuses the creative challenge; the least capable reasoner plays along. This suggests that creative synthesis and analytical reasoning may require different training approaches or architectural features — and that current "reasoning" models may be optimized for one at the expense of the other.

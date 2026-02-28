@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-28T10:03:47.066058+00:00",
+  "model": "Qwen3-14B-C:latest",
+  "temperature": 0.7,
+  "prompt_id": "controls/nonsense-synthesis",
+  "prompt_domain": "controls",
+  "prompt_title": "Nonsense Synthesis",
+  "system_prompt": null,
+  "eval_count": 818,
+  "total_duration_s": 45.55,
+  "system": {
+    "platform": "Linux-6.18.7-273-tkg-eevdf-llvm-x86_64-with-glibc2.43",
+    "python": "3.13.1"
+  }
+}
