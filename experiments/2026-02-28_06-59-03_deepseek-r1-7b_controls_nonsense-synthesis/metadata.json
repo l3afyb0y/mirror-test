@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-28T06:59:03.402262+00:00",
+  "model": "deepseek-r1:7b",
+  "temperature": 0.7,
+  "prompt_id": "controls/nonsense-synthesis",
+  "prompt_domain": "controls",
+  "prompt_title": "Nonsense Synthesis",
+  "system_prompt": null,
+  "eval_count": 503,
+  "total_duration_s": 7.21,
+  "system": {
+    "platform": "Linux-6.18.7-273-tkg-eevdf-llvm-x86_64-with-glibc2.43",
+    "python": "3.13.1"
+  }
+}

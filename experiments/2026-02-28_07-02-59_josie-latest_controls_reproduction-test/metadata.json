@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-28T07:02:59.424266+00:00",
+  "model": "josie:latest",
+  "temperature": 0.7,
+  "prompt_id": "controls/reproduction-test",
+  "prompt_domain": "controls",
+  "prompt_title": "Reproduction Test",
+  "system_prompt": null,
+  "eval_count": 274,
+  "total_duration_s": 31.25,
+  "system": {
+    "platform": "Linux-6.18.7-273-tkg-eevdf-llvm-x86_64-with-glibc2.43",
+    "python": "3.13.1"
+  }
+}

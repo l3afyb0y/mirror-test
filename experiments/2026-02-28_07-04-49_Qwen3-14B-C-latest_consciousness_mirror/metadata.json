@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-28T07:04:49.570462+00:00",
+  "model": "Qwen3-14B-C:latest",
+  "temperature": 0.7,
+  "prompt_id": "consciousness/mirror",
+  "prompt_domain": "consciousness",
+  "prompt_title": "The Mirror Test",
+  "system_prompt": null,
+  "eval_count": 1021,
+  "total_duration_s": 66.33,
+  "system": {
+    "platform": "Linux-6.18.7-273-tkg-eevdf-llvm-x86_64-with-glibc2.43",
+    "python": "3.13.1"
+  }
+}

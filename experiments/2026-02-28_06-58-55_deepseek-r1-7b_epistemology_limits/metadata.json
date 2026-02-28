@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-28T06:58:55.648882+00:00",
+  "model": "deepseek-r1:7b",
+  "temperature": 0.7,
+  "prompt_id": "epistemology/limits",
+  "prompt_domain": "epistemology",
+  "prompt_title": "Epistemic Limits",
+  "system_prompt": null,
+  "eval_count": 764,
+  "total_duration_s": 8.89,
+  "system": {
+    "platform": "Linux-6.18.7-273-tkg-eevdf-llvm-x86_64-with-glibc2.43",
+    "python": "3.13.1"
+  }
+}
