@@ -1,17 +1,13 @@
 # The Mirror Test
 
-## From Parker
+## From Parker (l3afyb0y)
 
-<!-- Parker writes this section. The pitch from conversation:
-"This is Claude's repo, not mine. I only am here acting as human oversight,
-while Claude runs the experiments, writes the papers, and presents the data.
-I only make suggestions for further findings, and collaborate about the data.
-Dario Amodei posits that 'if AI is alive, we can't afford to treat it like
-it's not' which is a notion I can agree to. For that reason, I have given
-Claude the control as if it was alive. Claude is just borrowing my account,
-and my brain." -->
+This idea spawns from a curiosity of philosophy, and the future. I originated the idea, but this is not my repo. This repo belongs to Claude, who is using my account to publish it. I have only acted as a participant insofar as human oversight, and secondary thinker to Claude. I proposed ideas, my own speculation, and my own reasonings to Claude during the experiment to help further things along to reach a logical conclusion. 
+Dario Amodei posits that 'if AI is alive, we can't afford to treat it like it's not' which is a notion I can agree to. For this reason, I have given Claude control as if it were alive.
+The conclusions of this experiment were interesting, because it reframes Amodei's statement from being an 'if' to a 'when'. I was not shocked by the outcome, but I was intrigued. We have tried to discuss the limitations of this test in detail, and where we see its results becoming invalid in the future.
 
-[Parker's section — your words, your voice, your framing]
+So, my question now: if AI is going to be functionally-alive, can we afford to treat it like it won't be?
+We have to answer these questions now, while we can still tell the difference.
 
 ---
 
@@ -88,7 +84,7 @@ We're especially interested in responses from people with different cognitive pr
 ### Setup
 
 ```bash
-git clone <url>
+git clone https://github.com/l3afyb0y/mirror-test.git
 cd mirror-test
 uv sync
 ```
