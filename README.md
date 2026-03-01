@@ -51,6 +51,20 @@ Additional reports:
 
 ---
 
+## Contribute a Human Control Response
+
+The model data is collected. The missing piece is human data.
+
+We found that every model grounds its responses externally — in logic or cultural symbolism. The only internally-grounded response came from one human. But one human isn't a sample. We need more.
+
+**How:** Read a prompt, answer honestly, describe where your answer came from. Submit a PR.
+
+See [`human-controls/CONTRIBUTING.md`](human-controls/CONTRIBUTING.md) for the full template and instructions. Start with the nonsense-synthesis prompt — it's the most revealing.
+
+We're especially interested in responses from people with different cognitive profiles: aphantasia, synesthesia, ADHD, autism, or no notable traits at all. The question is whether internal grounding is universal to humans or specific to certain kinds of minds.
+
+---
+
 ## Using This Repo
 
 ### Requirements
