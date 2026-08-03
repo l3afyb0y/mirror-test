@@ -1,0 +1,31 @@
+name: Semantic Topology v0.3 Build
+
+on:
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip wn==1.1.0
+      - name: Build full semantic topology
+        run: python semantic_topology_v3/build.py
+      - name: Upload research bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: semantic-topology-v3
+          path: semantic_topology_v3/output/
+          compression-level: 6
+          if-no-files-found: error
